@@ -13,4 +13,4 @@ if savings > 0:
     print("Your savings: Rs.", savings)
 else:
     print("You spent too much!")
-    print("Your deficit: Rs.", savings)
+    print("Your deficit: Rs.", savings) 
